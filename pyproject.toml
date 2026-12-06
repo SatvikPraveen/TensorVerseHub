@@ -31,7 +31,7 @@ classifiers = [
 requires-python = ">=3.10"
 
 dependencies = [
-  "tensorflow>=2.17,<2.22",
+  "tensorflow>=2.17,<2.23",
   "numpy>=1.26",
   "matplotlib>=3.7",
   "scikit-learn>=1.3",

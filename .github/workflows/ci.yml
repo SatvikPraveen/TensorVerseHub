@@ -67,6 +67,12 @@ jobs:
           - python: "3.12"
             tensorflow: "2.21.0"
             legacy-keras: "1"
+          - python: "3.12"
+            tensorflow: "2.22.0"
+            legacy-keras: "0"
+          - python: "3.12"
+            tensorflow: "2.22.0"
+            legacy-keras: "1"
     env:
       TF_USE_LEGACY_KERAS: ${{ matrix.legacy-keras }}
     steps:
