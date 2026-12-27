@@ -146,3 +146,7 @@ notes and [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
